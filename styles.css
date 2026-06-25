@@ -1,0 +1,294 @@
+/* ===============================
+   Color System (Luxury Theme)
+================================ */
+:root {
+    --black: #0f1115;
+    --black-soft: #1a1d24;
+    --gold: #d4af37;
+    --gold-dark: #b8962e;
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+}
+
+/* ===============================
+   Global
+================================ */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+/* ===============================
+   Header
+================================ */
+header {
+    background: linear-gradient(135deg, var(--black), var(--black-soft));
+    color: var(--gold);
+    padding: 18px 0;
+    text-align: center;
+    border-bottom: 2px solid var(--gold);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+/* ===============================
+   Main Section
+================================ */
+section {
+    padding: 26px;
+    margin: 40px auto;
+    max-width: 1100px;
+    background-color: var(--card);
+    border-radius: 18px;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+}
+
+section h2 {
+    margin-top: 0;
+    font-size: 22px;
+    color: var(--black);
+    border-left: 4px solid var(--gold);
+    padding-left: 10px;
+}
+
+/* ===============================
+   Table
+================================ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 22px;
+}
+
+table th,
+table td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+table th {
+    background-color: #fafafa;
+    font-weight: 600;
+    color: var(--black);
+}
+
+table tr:nth-child(even) {
+    background-color: #fcfcfc;
+}
+
+table tr:hover {
+    background-color: #fdf6e3;
+}
+
+/* ===============================
+   Buttons
+================================ */
+button {
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+/* BOOK (GREEN) */
+.btn-book {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+    border: none;
+    padding: 9px 24px;
+    border-radius: 999px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.btn-book:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(34,197,94,0.45);
+}
+
+/* BOOKED (RED) */
+.btn-booked {
+    background: linear-gradient(135deg, #ef4444, #b91c1c);
+    color: white;
+    border: none;
+    padding: 9px 24px;
+    border-radius: 999px;
+    cursor: not-allowed;
+    font-weight: 700;
+    opacity: 0.9;
+}
+
+.btn-booked:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* ===============================
+   Footer
+================================ */
+footer {
+    background-color: var(--black);
+    color: #aaa;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    font-size: 13px;
+    border-top: 1px solid var(--gold);
+}
+
+/* ===============================
+   Booking Modal
+================================ */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0,0,0,0.7);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    margin: 7% auto;
+    box-shadow: 0 25px 55px rgba(0,0,0,0.35);
+    animation: fadeIn 0.35s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        transform: translateY(-18px) scale(0.96);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+}
+
+.modal-content h2 {
+    margin-top: 0;
+    margin-bottom: 6px;
+    text-align: center;
+    font-size: 24px;
+    color: var(--black);
+}
+
+.room-info {
+    text-align: center;
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    font-size: 14px;
+}
+
+/* Modal Buttons */
+.modal-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+}
+
+.btn-cancel {
+    background: linear-gradient(135deg, #555, #222);
+    color: white;
+    border: none;
+    padding: 9px 24px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.btn-cancel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.35);
+}
+
+/* ===============================
+   Utility
+================================ */
+.hidden {
+    display: none;
+}
+
+/* ===============================
+   Message Box
+================================ */
+#messageBox {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 14px 28px;
+    border-radius: 14px;
+    font-weight: 700;
+    z-index: 2000;
+    box-shadow: 0 14px 30px rgba(0,0,0,0.3);
+}
+
+#messageBox.success {
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: white;
+}
+
+#messageBox.error {
+    background: linear-gradient(135deg, #ef4444, #b91c1c);
+    color: white;
+}
+
+/* ===============================
+   Auth & Admin
+================================ */
+#authSection input,
+#adminPanel input {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    margin: 10px auto;
+    padding: 11px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+}
+
+#authSection button,
+#adminPanel button {
+    margin: 8px;
+    padding: 9px 24px;
+    border-radius: 999px;
+    border: none;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: #1a1a1a;
+}
+
+#authSection button:hover,
+#adminPanel button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(212,175,55,0.45);
+}
+

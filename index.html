@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Reservation System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Hotel Reservation System</h1>
+</header>
+
+<!-- ===================== MESSAGE BOX ===================== -->
+<div id="messageBox" class="hidden"></div>
+
+<!-- ===================== AUTH ===================== -->
+<section id="authSection">
+    <h2>Login / Signup</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+    <button onclick="signup()">Signup</button>
+</section>
+
+<!-- ===================== ADMIN PANEL ===================== -->
+<section id="adminPanel" class="hidden">
+    <h2>Admin Panel</h2>
+
+    <input type="text" id="adminRoomNumber" placeholder="Room Number">
+    <input type="text" id="adminRoomType" placeholder="Room Type">
+    <input type="number" id="adminPrice" placeholder="Price">
+
+    <button onclick="addRoom()">Add Room</button>
+</section>
+
+<!-- ===================== ROOMS ===================== -->
+<section id="roomsSection" class="hidden">
+    <h2>Available Rooms</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Room Number</th>
+                <th>Room Type</th>
+                <th>Price</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="roomsTableBody"></tbody>
+    </table>
+</section>
+
+<!-- ===================== BOOKING MODAL ===================== -->
+<div id="bookingModal" class="modal">
+    <div class="modal-content">
+        <h2>Book Room</h2>
+        <p class="room-info">Room <span id="roomLabel"></span></p>
+
+        <input type="text" id="guestName" placeholder="Guest Name">
+        <input type="date" id="checkIn">
+        <input type="date" id="checkOut">
+
+        <div class="modal-actions">
+            <button onclick="confirmBooking()">Confirm</button>
+            <button class="btn-cancel" onclick="closeModal()">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 Hotel Reservation System</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
+
+
+ī

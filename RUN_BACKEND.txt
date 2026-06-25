@@ -1,0 +1,7 @@
+
+
+Compile:
+javac -cp ".;lib/mysql-connector-java-8.0.30.jar" -d out src\HotelServer.java
+
+Run:
+java -cp ".;lib/mysql-connector-java-8.0.30.jar;out" HotelServer

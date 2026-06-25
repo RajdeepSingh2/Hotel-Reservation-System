@@ -1,0 +1,34 @@
+# Compiled class files
+*.class
+out/
+
+# Log files
+*.log
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+config.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+dist/
+target/
+bin/
+
+# IDE metadata
+.metadata/
+.classpath
+.project
+.settings/
